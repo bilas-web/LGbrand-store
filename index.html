@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LG  | معرض الأجهزة المنزلية وعروض التخفيضات</title>
+    <title>LG جيجل | معرض الأجهزة المنزلية وعروض اتخ</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
@@ -627,7 +627,7 @@
         <a href="#" class="brand-wrap">
             <div class="lg-logo-badge">LG</div>
             <div class="brand-text">
-                <strong>LG جيجل</strong>
+                <strong>LG </strong>
                 <span>أجهزة منزلية وكهرومنزلية أصلية</span>
             </div>
         </a>
@@ -644,7 +644,7 @@
 
     <section class="hero" id="home">
         <div>
-            <span class="hero-tag"> • ضمان رسمي وخدمة ما بعد البيع</span>
+            <span class="hero-tag">جيجل • ضمان رسمي وخدمة ما بعد البيع</span>
             <h1>كل تجهيزات بيتك من <span style="text-decoration: underline;">LG </span> في مكان واحد</h1>
             <p>ثلاجات (فريجيدار)، أفران (فورنو)، غسالات، ميكسور، باتور، وتلفزيونات بأسعار واضحة، عروض محدودة المدة، وحجز مباشر عبر الواتساب.</p>
             <div class="hero-btns">
@@ -771,7 +771,7 @@
             {
                 id: "deal-1",
                 name: "ثلاجة LG Inverter 480L No-Frost",
-                desc: "توفير كبير في الكهرباء + ضمان المحرك + توصيل داخل ",
+                desc: "توفير كبير في الكهرباء + ضمان المحرك + توصيل داخل جيجل",
                 oldPrice: "138,000 دج",
                 newPrice: "112,000 دج",
                 save: "تربح 26,000 دج",
@@ -913,7 +913,7 @@
         function renderDeals() {
             const grid = document.getElementById("dealsGrid");
             grid.innerHTML = deals.map(d => {
-                const msg = encodeURIComponent(`سلام LG جيجل، حاب نحجز عرض التخفيض: ${d.name} بسعر ${d.newPrice} (بدل ${d.oldPrice})`);
+                const msg = encodeURIComponent(`سلام LG ، حاب نحجز عرض التخفيض: ${d.name} بسعر ${d.newPrice} (بدل ${d.oldPrice})`);
                 return `
                     <article class="deal-card">
                         <span class="deal-badge">${d.discount}</span>
@@ -965,7 +965,7 @@
             const list = filter === "all" ? products : products.filter(p => p.cat === filter);
             grid.innerHTML = list.map(p => {
                 const msg = encodeURIComponent(`سلام LG ، حاب نستفسر على: ${p.name} (${p.price})`);
-                return '
+                return `
                     <article class="product-card">
                         <div class="p-img-box">
                             <span class="p-badge">${p.badge}</span>
