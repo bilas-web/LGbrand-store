@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LG جيجل | معرض الأجهزة المنزلية وعروض التخفيضات</title>
+    <title>LG  | معرض الأجهزة المنزلية وعروض التخفيضات</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
@@ -644,8 +644,8 @@
 
     <section class="hero" id="home">
         <div>
-            <span class="hero-tag">جيجل • ضمان رسمي وخدمة ما بعد البيع</span>
-            <h1>كل تجهيزات بيتك من <span style="text-decoration: underline;">LG جيجل</span> في مكان واحد</h1>
+            <span class="hero-tag"> • ضمان رسمي وخدمة ما بعد البيع</span>
+            <h1>كل تجهيزات بيتك من <span style="text-decoration: underline;">LG </span> في مكان واحد</h1>
             <p>ثلاجات (فريجيدار)، أفران (فورنو)، غسالات، ميكسور، باتور، وتلفزيونات بأسعار واضحة، عروض محدودة المدة، وحجز مباشر عبر الواتساب.</p>
             <div class="hero-btns">
                 <a href="#deals" class="btn-white"><i class="fa-solid fa-fire"></i> شوف عروض التخفيضات</a>
@@ -654,7 +654,7 @@
         </div>
         <div class="hero-card">
             <div class="hero-big-lg">LG</div>
-            <h2>شوروم LG جيجل</h2>
+            <h2>شوروم LG </h2>
             <p>Life's Good • كل جديد الأجهزة المنزلية</p>
         </div>
     </section>
@@ -666,7 +666,7 @@
         </div>
         <div class="trust-item">
             <i class="fa-solid fa-truck-fast"></i>
-            <div><strong>توصيل سريع</strong><small>داخل ولاية جيجل والبلديات</small></div>
+            <div><strong>توصيل سريع</strong><small>داخل ولاية  والبلديات</small></div>
         </div>
         <div class="trust-item">
             <i class="fa-solid fa-clock"></i>
@@ -682,7 +682,7 @@
     <section id="deals" class="deals-section">
         <div class="sec-head">
             <span>فرص الموسم • كمية محدودة</span>
-            <h2>عروض وتخفيضات LG جيجل</h2>
+            <h2>عروض وتخفيضات LG </h2>
         </div>
 
         <div class="deals-banner">
@@ -758,7 +758,7 @@
     </section>
 
     <footer>
-        © 2026 <strong>شوروم LG جيجل</strong> — جميع الحقوق محفوظة.
+        © 2026 <strong>شوروم LG </strong> — جميع الحقوق محفوظة.
     </footer>
 
     <script>
@@ -771,7 +771,7 @@
             {
                 id: "deal-1",
                 name: "ثلاجة LG Inverter 480L No-Frost",
-                desc: "توفير كبير في الكهرباء + ضمان المحرك + توصيل داخل جيجل",
+                desc: "توفير كبير في الكهرباء + ضمان المحرك + توصيل داخل ",
                 oldPrice: "138,000 دج",
                 newPrice: "112,000 دج",
                 save: "تربح 26,000 دج",
@@ -964,8 +964,8 @@
             const grid = document.getElementById("productsGrid");
             const list = filter === "all" ? products : products.filter(p => p.cat === filter);
             grid.innerHTML = list.map(p => {
-                const msg = encodeURIComponent(`سلام LG جيجل، حاب نستفسر على: ${p.name} (${p.price})`);
-                return `
+                const msg = encodeURIComponent(`سلام LG ، حاب نستفسر على: ${p.name} (${p.price})`);
+                return '
                     <article class="product-card">
                         <div class="p-img-box">
                             <span class="p-badge">${p.badge}</span>
@@ -1002,7 +1002,7 @@
             const phone = document.getElementById("custPhone").value;
             const prod = document.getElementById("custProduct").value;
             const note = document.getElementById("custNote").value;
-            const text = encodeURIComponent(`سلام شوروم LG جيجل\nالاسم: ${name}\nالهاتف: ${phone}\nالطلب: ${prod}\nملاحظة: ${note}`);
+            const text = encodeURIComponent(`سلام شوروم LG \nالاسم: ${name}\nالهاتف: ${phone}\nالطلب: ${prod}\nملاحظة: ${note}`);
             window.open(`https://wa.me/${WA_NUMBER}?text=${text}`, "_blank");
         }
 
